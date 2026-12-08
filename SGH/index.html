@@ -1,5 +1,5 @@
 <!--
-  DASHBOARD TEMPLATE v6 — read this fully before touching this file.
+  DASHBOARD TEMPLATE v7 — read this fully before touching this file.
   As of v6, this file is read directly by ClaudeRepo/scripts/render_dashboard.py
   (a fixed Python script, not a per-week AI agent) — see agents.md. The RULES
   section below is now maintainer documentation for that script's author
@@ -7,6 +7,46 @@
   discipline it describes (never remove/rename a SECTION marker, keep
   structure identical week to week) still applies and is what the script
   depends on.
+
+  WHAT CHANGED FROM v6 (site-wide ticker search + honest refresh timestamp,
+  from an end-user-advocate review):
+    p. New site-wide ticker search box (#tickerJumpInput, near the top of
+       the page, outside every tab-panel so it stays visible on every tab)
+       lets a visitor jump straight to any ticker's own page even if it
+       isn't listed as a mover or on a watchlist this run -- previously the
+       only way to reach a ticker's page was clicking a link that happened
+       to be on the current page. Fetches market-dashboard/ticker-index.json
+       ONCE at load (a lightweight {ticker: {name, market}} file generated
+       by render_dashboard.py's build_ticker_index -- NOT the much larger,
+       ever-growing tickers.json, which carries every ticker's full history
+       array) -- no other new network calls, no polling. Reuses the
+       .filter-input class purely for visual consistency (and gets
+       Esc-to-clear for free from the existing keyboard-shortcuts handler,
+       since that handler matches on the class, not a specific element) --
+       it's NOT wired into the existing "/" focus-filter shortcut (which
+       stays scoped to whichever tab/subtab's own local filter box is
+       visible, unchanged) because this box's job (site-wide navigation) is
+       a different action from local filtering, not a variant of it. Gets
+       its own "t" shortcut instead, documented in the hint-bar alongside
+       "/" and Esc. Static-only on this page -- not added to archive/<date>
+       .html (those are deliberately static, no-JS snapshots per rule 4
+       below) or individual ticker pages, to keep this change small and
+       reviewable; the main dashboard is already the site's hub every
+       ticker link ultimately points back to via "&larr; Back to dashboard".
+    q. A second, honest "Data last refreshed: {{DATE}}" line under the
+       existing SECTION:DATE meta line -- specifically to counter the false
+       impression the live-ticking price strip/index cards/live-dots can
+       give that the WHOLE page is real-time, when the underlying movers/
+       ratings/watchlists data is only as fresh as this run. Deliberately a
+       plain calendar date, not a fabricated HH:MM timestamp -- nothing in
+       this pipeline tracks time-of-day (see render_dashboard.py's
+       render_index_html), so inventing one would violate this project's
+       no-fabricated-data rule. Reuses the exact same `date` value already
+       stamped onto the index cards' `as_of` field, not a new source.
+       Complements, doesn't replace, the existing .ticker-strip-note caption
+       further down the page (that one explains strip-vs-movers-list drift
+       specifically; this one is the first, most prominent signal a visitor
+       sees before scrolling at all).
 
   WHAT CHANGED FROM v5 (visual redesign + Signal Scorecard):
     l. Full CSS reskin from the plain default-dark-theme palette to a
@@ -219,21 +259,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Weekly Market Dashboard - 2026-08-13</title>
+<title>Weekly Market Dashboard - 2026-12-08</title>
+<link rel="stylesheet" href="/shell.css">
+<script src="/themes.js"></script>
+<script src="/shell.js" defer></script>
 <style>
   :root{
-    --bg:#0b0f14; --surface:#12181f; --surface-2:#161d25; --border:#1e2732;
-    --text:#c9d2db; --text-dim:#6b7885; --text-bright:#eef2f6;
-    --amber:#e8a33d; --amber-dim:#8a641f; --amber-bg:rgba(232,163,61,.10);
-    --blue:#5b9fe8; --blue-dim:#2f5c8a; --blue-bg:rgba(91,159,232,.12);
-    --up:#4cc38a; --down:#ff6b5e;
-    --mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
-    --sans:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    /* Colours, fonts and themes come from /shell.css and /themes.js (hand-copied from
+       barnyard-hub). These are only the names this page's rules use that the shell does
+       not already define. */
+    --blue:var(--info); --blue-dim:color-mix(in srgb, var(--info) 55%, var(--bg)); --blue-bg:var(--info-soft);
+    --mono:var(--font-mono); --sans:var(--font-body);
   }
   html{overflow-x:hidden;}
-  body{font-family:var(--sans);max-width:1040px;margin:0 auto;padding:16px;line-height:1.5;background:var(--bg);color:var(--text);}
-  h1{font-size:1.4rem;font-weight:800;letter-spacing:-.01em;margin-bottom:4px;color:var(--text-bright);text-transform:uppercase;}
-  h2{font-size:.85rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--text-bright);border-bottom:1px solid var(--border);padding-bottom:6px;margin-top:32px;}
+  /* body frame, colours and fonts: /shell.css */
+  h1{font:700 30px/1.1 var(--font-display);letter-spacing:-.02em;margin:12px 0 6px;color:var(--text-bright);text-wrap:balance;}
+  h2{font:600 17px/1.3 var(--font-display);letter-spacing:-.005em;color:var(--text-bright);border-bottom:1px solid var(--border);padding-bottom:8px;margin-top:36px;}
   .meta{color:var(--text-dim);font-size:.85rem;}
   /* Static-vs-live caption directly under the ticker strip -- inherits
      .meta's color/size (applied alongside it, class="meta ticker-strip-note")
@@ -244,7 +285,7 @@
   .ticker-strip-note{margin:6px 2px 18px;}
   table{width:100%;border-collapse:collapse;margin:12px 0 24px;font-size:.85rem;}
   th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--border);vertical-align:top;}
-  th{background:var(--surface);color:var(--text-dim);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;font-weight:700;}
+  th{background:var(--surface);color:var(--text-dim);font-size:.78rem;font-weight:500;}
   th.sortable{cursor:pointer;user-select:none;}
   th.sortable:hover{color:var(--amber);}
   th.sortable::after{content:" \21C5";opacity:.4;font-size:.8em;}
@@ -279,6 +320,26 @@
   .filter-input{width:100%;box-sizing:border-box;padding:8px 10px;margin:8px 0;background:var(--bg);border:1px solid var(--border);color:var(--text);border-radius:3px;font-size:.85rem;font-family:var(--mono);}
   .filter-input::placeholder{color:var(--text-dim);}
   .filter-input:focus{outline:1px solid var(--amber);border-color:var(--amber);}
+  /* "Data last refreshed" line under the main SECTION:DATE meta line --
+     see render_index_html's DATE fill in render_dashboard.py for what
+     sets this and why it's a plain date, not a fabricated time-of-day. */
+  .refreshed-note{margin-top:2px;}
+  /* Site-wide ticker search (#tickerJumpInput) -- lives outside every
+     tab-panel so it's visible regardless of the active tab. Reuses
+     .filter-input above for the input's own look; this just adds the
+     results-dropdown chrome. See the script block near the bottom of this
+     file for the fetch/matching/keyboard-nav logic, and
+     render_dashboard.py's build_ticker_index for what populates
+     ticker-index.json. */
+  .ticker-jump{position:relative;max-width:420px;margin:6px 0 20px;}
+  .ticker-jump-results{list-style:none;margin:0;padding:4px 0;position:absolute;top:calc(100% - 4px);left:0;right:0;
+    background:var(--surface-2);border:1px solid var(--border);border-radius:3px;max-height:260px;overflow-y:auto;
+    z-index:10;box-shadow:0 4px 14px rgba(0,0,0,.4);}
+  .ticker-jump-result{display:flex;align-items:center;gap:6px;padding:6px 10px;cursor:pointer;font-size:.82rem;}
+  .ticker-jump-result strong{color:var(--text-bright);}
+  .ticker-jump-result:hover,.ticker-jump-result.active{background:var(--amber-bg);}
+  .ticker-jump-result:hover strong,.ticker-jump-result.active strong{color:var(--amber);}
+  .ticker-jump-status{margin:4px 2px 0;}
   .tabs{display:flex;gap:4px;border-bottom:1px solid var(--border);margin:20px 0 0;flex-wrap:wrap;}
   .tab-btn{background:none;border:none;color:var(--text-dim);padding:10px 16px;cursor:pointer;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-bottom:2px solid transparent;font-family:var(--sans);}
   .tab-btn.active{color:var(--text-bright);border-bottom-color:var(--amber);}
@@ -397,6 +458,19 @@
   .chip b{color:var(--text-bright);}
   .chip .stars{color:var(--amber);font-family:var(--mono);letter-spacing:1px;}
   .chip.na{opacity:.6;font-style:italic;}
+
+  /* Very wide screens, main dashboard only (its <body data-wide>; archive and ticker pages do not opt in,
+     see /shell.css). On the Markets tab the index cards and the analyst highlights move into a rail
+     beside the Notable Movers list, so a large monitor is not left a third empty; the movers list
+     keeps its normal single-row layout. Below 1900px the three groups just stack in page order. */
+  @media (min-width:1900px){
+    body[data-wide] .markets-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(420px,520px);column-gap:44px;align-items:start;}
+    body[data-wide] .markets-grid > .mk-b{grid-column:1;grid-row:1 / span 2;}
+    body[data-wide] .markets-grid > .mk-a{grid-column:2;grid-row:1;}
+    body[data-wide] .markets-grid > .mk-c{grid-column:2;grid-row:2;}
+    body[data-wide] .markets-grid .index-cards{flex-direction:column;}
+    body[data-wide] .markets-grid .index-cards .card{flex:0 0 auto;}
+  }
 </style>
 </head>
 <body>
@@ -409,11 +483,12 @@
 
 <h2>This Week</h2>
 <div class="card">
-    Price: <span class="live-price" data-live-field="price" data-live-symbol="SGH" data-live-market="ASX">price not available</span> (2026-08-13), <span class="up live-price" data-live-field="change" data-live-symbol="SGH" data-live-market="ASX">+1.97%</span> (day, live). <span class="live-dot" data-live-field="dot" data-live-symbol="SGH" data-live-market="ASX" title="Live price"></span><br>
-    No Morningstar coverage found<br>
+    Price: <span class="live-price" data-live-field="price" data-live-symbol="SGH" data-live-market="ASX">$41.0</span> (2026-12-08), <span class="down live-price" data-live-field="change" data-live-symbol="SGH" data-live-market="ASX">-3.67% ($-1.56)</span> (day, live). <span class="live-dot" data-live-field="dot" data-live-symbol="SGH" data-live-market="ASX" title="Live price"></span><br>
+    No analyst-consensus coverage found<br>
     Watchlists: None this week.<br>
-    <span class="meta">No additional context recorded.</span><br>
-    Source: Not recorded
+    <span class="meta">Snapshot: 52-Wk 35.36 to 51.99 - Div Yield 1.56%. Sourced from the same page already used for price verification.</span><br>
+    <span class="meta">Only 2 payment(s) in trailing 12mo -- irregular</span><br>
+    Source: Yahoo Finance (free)
 </div>
 
 <h2>Trend</h2>
@@ -438,7 +513,7 @@
 <script>
 (function(){
   fetch('../tickers.json').then(function(r){ return r.json(); }).catch(function(){ return {}; }).then(function(data){
-    var entry = data['SGH'];
+    var entry = data["SGH"];
     var hist = (entry && entry.history) || [];
     var series = hist.map(function(h){ return h.price; }).filter(function(v){ return typeof v === 'number'; });
     var canvas = document.getElementById('tickerTrendChart');
@@ -468,7 +543,7 @@
 
 <script>
 (function(){
-  var bars = [];
+  var bars = [{"date": "2026-09-08", "open": 39.0, "high": 39.47, "low": 38.3, "close": 38.36}, {"date": "2026-09-09", "open": 38.05, "high": 38.38, "low": 37.85, "close": 38.32}, {"date": "2026-09-10", "open": 37.5, "high": 38.1, "low": 37.32, "close": 37.94}, {"date": "2026-09-11", "open": 37.51, "high": 38.02, "low": 37.42, "close": 37.71}, {"date": "2026-09-14", "open": 37.8, "high": 37.97, "low": 36.6, "close": 36.6}, {"date": "2026-09-15", "open": 36.95, "high": 37.32, "low": 36.26, "close": 36.26}, {"date": "2026-09-16", "open": 36.46, "high": 37.14, "low": 36.46, "close": 36.8}, {"date": "2026-09-17", "open": 36.97, "high": 37.26, "low": 36.83, "close": 36.83}, {"date": "2026-09-18", "open": 36.99, "high": 37.25, "low": 36.61, "close": 36.91}, {"date": "2026-09-21", "open": 36.75, "high": 36.75, "low": 36.37, "close": 36.4}, {"date": "2026-09-22", "open": 36.63, "high": 36.69, "low": 36.16, "close": 36.51}, {"date": "2026-09-23", "open": 36.75, "high": 36.95, "low": 36.48, "close": 36.69}, {"date": "2026-09-24", "open": 36.01, "high": 36.92, "low": 35.97, "close": 36.86}, {"date": "2026-09-25", "open": 36.58, "high": 36.93, "low": 35.36, "close": 36.2}, {"date": "2026-09-28", "open": 36.12, "high": 36.19, "low": 35.85, "close": 36.1}, {"date": "2026-09-29", "open": 36.3, "high": 36.43, "low": 36.05, "close": 36.36}, {"date": "2026-09-30", "open": 36.53, "high": 37.95, "low": 36.51, "close": 37.52}, {"date": "2026-10-01", "open": 37.06, "high": 37.42, "low": 36.72, "close": 36.98}, {"date": "2026-10-02", "open": 37.19, "high": 37.38, "low": 37.01, "close": 37.24}, {"date": "2026-10-04", "open": 37.5, "high": 37.63, "low": 37.2, "close": 37.39}, {"date": "2026-10-05", "open": 37.74, "high": 37.85, "low": 37.35, "close": 37.77}, {"date": "2026-10-06", "open": 37.63, "high": 37.93, "low": 37.45, "close": 37.74}, {"date": "2026-10-07", "open": 37.31, "high": 37.79, "low": 37.31, "close": 37.38}, {"date": "2026-10-08", "open": 37.44, "high": 38.04, "low": 37.44, "close": 37.89}, {"date": "2026-10-11", "open": 37.85, "high": 38.09, "low": 37.73, "close": 37.94}, {"date": "2026-10-12", "open": 38.06, "high": 38.12, "low": 37.76, "close": 38.08}, {"date": "2026-10-13", "open": 38.23, "high": 38.5, "low": 37.95, "close": 38.04}, {"date": "2026-10-14", "open": 37.32, "high": 38.17, "low": 37.32, "close": 38.06}, {"date": "2026-10-15", "open": 38.5, "high": 38.85, "low": 38.2, "close": 38.75}, {"date": "2026-10-18", "open": 38.86, "high": 39.08, "low": 38.57, "close": 38.91}, {"date": "2026-10-19", "open": 38.87, "high": 39.44, "low": 38.78, "close": 39.31}, {"date": "2026-10-20", "open": 39.54, "high": 39.69, "low": 39.09, "close": 39.29}, {"date": "2026-10-21", "open": 39.6, "high": 40.19, "low": 39.32, "close": 40.04}, {"date": "2026-10-22", "open": 40.12, "high": 40.23, "low": 39.495, "close": 39.76}, {"date": "2026-10-25", "open": 39.66, "high": 39.91, "low": 39.36, "close": 39.58}, {"date": "2026-10-26", "open": 39.6, "high": 39.92, "low": 39.3, "close": 39.71}, {"date": "2026-10-27", "open": 40.0, "high": 40.07, "low": 39.5, "close": 39.5}, {"date": "2026-10-28", "open": 39.68, "high": 40.31, "low": 39.48, "close": 39.94}, {"date": "2026-10-29", "open": 40.35, "high": 41.19, "low": 40.03, "close": 40.76}, {"date": "2026-11-01", "open": 41.03, "high": 41.99, "low": 40.95, "close": 41.99}, {"date": "2026-11-02", "open": 41.99, "high": 42.74, "low": 41.785, "close": 42.31}, {"date": "2026-11-03", "open": 42.15, "high": 42.24, "low": 41.175, "close": 41.21}, {"date": "2026-11-04", "open": 42.32, "high": 42.64, "low": 41.935, "close": 42.48}, {"date": "2026-11-05", "open": 42.04, "high": 42.46, "low": 41.41, "close": 42.46}, {"date": "2026-11-08", "open": 42.12, "high": 42.91, "low": 42.12, "close": 42.62}, {"date": "2026-11-09", "open": 42.96, "high": 43.65, "low": 42.84, "close": 43.65}, {"date": "2026-11-10", "open": 43.9, "high": 44.41, "low": 43.35, "close": 43.35}, {"date": "2026-11-11", "open": 43.61, "high": 43.82, "low": 42.95, "close": 43.43}, {"date": "2026-11-12", "open": 42.5, "high": 42.59, "low": 41.66, "close": 42.45}, {"date": "2026-11-15", "open": 42.08, "high": 42.615, "low": 42.03, "close": 42.15}, {"date": "2026-11-16", "open": 41.56, "high": 41.96, "low": 41.06, "close": 41.06}, {"date": "2026-11-17", "open": 40.99, "high": 41.2, "low": 40.47, "close": 40.7}, {"date": "2026-11-18", "open": 40.6, "high": 40.85, "low": 40.03, "close": 40.03}, {"date": "2026-11-19", "open": 39.55, "high": 40.34, "low": 38.96, "close": 39.49}, {"date": "2026-11-22", "open": 39.18, "high": 40.005, "low": 39.1, "close": 39.5}, {"date": "2026-11-23", "open": 39.81, "high": 40.51, "low": 39.76, "close": 40.38}, {"date": "2026-11-24", "open": 39.88, "high": 40.38, "low": 39.88, "close": 40.14}, {"date": "2026-11-25", "open": 40.15, "high": 40.51, "low": 39.96, "close": 40.39}, {"date": "2026-11-26", "open": 40.84, "high": 40.94, "low": 40.0, "close": 40.83}, {"date": "2026-11-29", "open": 41.0, "high": 41.69, "low": 40.92, "close": 41.62}, {"date": "2026-11-30", "open": 41.9, "high": 42.12, "low": 41.48, "close": 42.12}, {"date": "2026-12-01", "open": 42.16, "high": 42.62, "low": 41.91, "close": 42.42}, {"date": "2026-12-02", "open": 42.62, "high": 42.86, "low": 42.35, "close": 42.49}, {"date": "2026-12-03", "open": 42.81, "high": 43.25, "low": 42.65, "close": 42.84}, {"date": "2026-12-06", "open": 43.05, "high": 43.05, "low": 42.5, "close": 42.56}, {"date": "2026-12-08", "open": 42.5, "high": 42.64, "low": 40.9, "close": 41.0}];
   var canvas = document.getElementById('tickerCandleChart');
   var tooltip = document.getElementById('tickerCandleTooltip');
   if (!canvas) return;
