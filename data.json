@@ -867,5 +867,15 @@
     "dividends_count": 7,
     "nasdaq_week_pct": -0.11,
     "asx_week_pct": -0.71
+  },
+  {
+    "date": "2026-12-11",
+    "nasdaq_level": 632.6,
+    "asx_level": 8874.8,
+    "midterm_count": 18,
+    "longterm_count": 0,
+    "dividends_count": 10,
+    "nasdaq_week_pct": -3.33,
+    "asx_week_pct": -3.13
   }
 ]

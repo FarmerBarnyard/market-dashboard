@@ -1174,5 +1174,9 @@
   "SCG": {
     "name": "SCG",
     "market": "ASX"
+  },
+  "BGA": {
+    "name": "BGA",
+    "market": "ASX"
   }
 }
