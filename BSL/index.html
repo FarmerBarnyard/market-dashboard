@@ -259,21 +259,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Weekly Market Dashboard - 2026-09-19</title>
+<title>Weekly Market Dashboard - 2026-12-17</title>
+<link rel="stylesheet" href="/shell.css">
+<script src="/themes.js"></script>
+<script src="/shell.js" defer></script>
 <style>
   :root{
-    --bg:#0b0f14; --surface:#12181f; --surface-2:#161d25; --border:#1e2732;
-    --text:#c9d2db; --text-dim:#6b7885; --text-bright:#eef2f6;
-    --amber:#e8a33d; --amber-dim:#8a641f; --amber-bg:rgba(232,163,61,.10);
-    --blue:#5b9fe8; --blue-dim:#2f5c8a; --blue-bg:rgba(91,159,232,.12);
-    --up:#4cc38a; --down:#ff6b5e;
-    --mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
-    --sans:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    /* Colours, fonts and themes come from /shell.css and /themes.js (hand-copied from
+       barnyard-hub). These are only the names this page's rules use that the shell does
+       not already define. */
+    --blue:var(--info); --blue-dim:color-mix(in srgb, var(--info) 55%, var(--bg)); --blue-bg:var(--info-soft);
+    --mono:var(--font-mono); --sans:var(--font-body);
   }
   html{overflow-x:hidden;}
-  body{font-family:var(--sans);max-width:1040px;margin:0 auto;padding:16px;line-height:1.5;background:var(--bg);color:var(--text);}
-  h1{font-size:1.4rem;font-weight:800;letter-spacing:-.01em;margin-bottom:4px;color:var(--text-bright);text-transform:uppercase;}
-  h2{font-size:.85rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--text-bright);border-bottom:1px solid var(--border);padding-bottom:6px;margin-top:32px;}
+  /* body frame, colours and fonts: /shell.css */
+  h1{font:700 30px/1.1 var(--font-display);letter-spacing:-.02em;margin:12px 0 6px;color:var(--text-bright);text-wrap:balance;}
+  h2{font:600 17px/1.3 var(--font-display);letter-spacing:-.005em;color:var(--text-bright);border-bottom:1px solid var(--border);padding-bottom:8px;margin-top:36px;}
   .meta{color:var(--text-dim);font-size:.85rem;}
   /* Static-vs-live caption directly under the ticker strip -- inherits
      .meta's color/size (applied alongside it, class="meta ticker-strip-note")
@@ -284,7 +285,7 @@
   .ticker-strip-note{margin:6px 2px 18px;}
   table{width:100%;border-collapse:collapse;margin:12px 0 24px;font-size:.85rem;}
   th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--border);vertical-align:top;}
-  th{background:var(--surface);color:var(--text-dim);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;font-weight:700;}
+  th{background:var(--surface);color:var(--text-dim);font-size:.78rem;font-weight:500;}
   th.sortable{cursor:pointer;user-select:none;}
   th.sortable:hover{color:var(--amber);}
   th.sortable::after{content:" \21C5";opacity:.4;font-size:.8em;}
@@ -457,6 +458,19 @@
   .chip b{color:var(--text-bright);}
   .chip .stars{color:var(--amber);font-family:var(--mono);letter-spacing:1px;}
   .chip.na{opacity:.6;font-style:italic;}
+
+  /* Very wide screens, main dashboard only (its <body data-wide>; archive and ticker pages do not opt in,
+     see /shell.css). On the Markets tab the index cards and the analyst highlights move into a rail
+     beside the Notable Movers list, so a large monitor is not left a third empty; the movers list
+     keeps its normal single-row layout. Below 1900px the three groups just stack in page order. */
+  @media (min-width:1900px){
+    body[data-wide] .markets-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(420px,520px);column-gap:44px;align-items:start;}
+    body[data-wide] .markets-grid > .mk-b{grid-column:1;grid-row:1 / span 2;}
+    body[data-wide] .markets-grid > .mk-a{grid-column:2;grid-row:1;}
+    body[data-wide] .markets-grid > .mk-c{grid-column:2;grid-row:2;}
+    body[data-wide] .markets-grid .index-cards{flex-direction:column;}
+    body[data-wide] .markets-grid .index-cards .card{flex:0 0 auto;}
+  }
 </style>
 </head>
 <body>
@@ -469,10 +483,10 @@
 
 <h2>This Week</h2>
 <div class="card">
-    Price: <span class="live-price" data-live-field="price" data-live-symbol="BSL" data-live-market="ASX">$29.95</span> (2026-09-19), <span class="down live-price" data-live-field="change" data-live-symbol="BSL" data-live-market="ASX">-3.09% ($-0.96)</span> (day, live). <span class="live-dot" data-live-field="dot" data-live-symbol="BSL" data-live-market="ASX" title="Live price"></span><br>
+    Price: <span class="live-price" data-live-field="price" data-live-symbol="BSL" data-live-market="ASX">$34.11</span> (2026-12-17), <span class="up live-price" data-live-field="change" data-live-symbol="BSL" data-live-market="ASX">+2.84% ($+0.95)</span> (day, live). <span class="live-dot" data-live-field="dot" data-live-symbol="BSL" data-live-market="ASX" title="Live price"></span><br>
     No analyst-consensus coverage found<br>
     Watchlists: Dividends.<br>
-    <span class="meta">Snapshot: 52-Wk 20.23 to 35.26 - Div Yield 10.02%. Sourced from the same page already used for price verification.</span><br>
+    <span class="meta">Snapshot: 52-Wk 23.4 to 35.26 - Div Yield 8.8%. Sourced from the same page already used for price verification.</span><br>
     <span class="meta">3 payments in trailing 12mo (Yahoo data)</span><br>
     Source: Yahoo Finance (free)
 </div>
@@ -499,7 +513,7 @@
 <script>
 (function(){
   fetch('../tickers.json').then(function(r){ return r.json(); }).catch(function(){ return {}; }).then(function(data){
-    var entry = data['BSL'];
+    var entry = data["BSL"];
     var hist = (entry && entry.history) || [];
     var series = hist.map(function(h){ return h.price; }).filter(function(v){ return typeof v === 'number'; });
     var canvas = document.getElementById('tickerTrendChart');
@@ -529,7 +543,7 @@
 
 <script>
 (function(){
-  var bars = [{"date": "2026-06-22", "open": 33.4, "high": 33.755, "low": 33.25, "close": 33.5}, {"date": "2026-06-23", "open": 33.75, "high": 33.75, "low": 32.66, "close": 32.92}, {"date": "2026-06-24", "open": 32.4, "high": 33.22, "low": 32.39, "close": 32.77}, {"date": "2026-06-25", "open": 33.2, "high": 33.285, "low": 32.88, "close": 33.15}, {"date": "2026-06-26", "open": 33.5, "high": 33.87, "low": 33.32, "close": 33.46}, {"date": "2026-06-29", "open": 33.25, "high": 33.44, "low": 32.9, "close": 33.14}, {"date": "2026-06-30", "open": 32.41, "high": 32.555, "low": 31.54, "close": 31.87}, {"date": "2026-07-01", "open": 31.95, "high": 32.1, "low": 31.095, "close": 31.34}, {"date": "2026-07-02", "open": 30.82, "high": 30.99, "low": 30.23, "close": 30.4}, {"date": "2026-07-03", "open": 30.1, "high": 31.32, "low": 30.1, "close": 31.32}, {"date": "2026-07-06", "open": 31.18, "high": 31.55, "low": 31.12, "close": 31.46}, {"date": "2026-07-07", "open": 31.74, "high": 32.2, "low": 31.29, "close": 31.58}, {"date": "2026-07-08", "open": 31.84, "high": 32.75, "low": 31.53, "close": 32.43}, {"date": "2026-07-09", "open": 31.89, "high": 32.27, "low": 31.43, "close": 32.0}, {"date": "2026-07-10", "open": 31.64, "high": 32.12, "low": 31.64, "close": 32.0}, {"date": "2026-07-13", "open": 32.52, "high": 32.52, "low": 31.84, "close": 32.0}, {"date": "2026-07-14", "open": 31.75, "high": 32.29, "low": 31.66, "close": 32.04}, {"date": "2026-07-15", "open": 32.29, "high": 32.61, "low": 31.83, "close": 32.4}, {"date": "2026-07-16", "open": 32.25, "high": 32.89, "low": 32.0, "close": 32.5}, {"date": "2026-07-17", "open": 32.45, "high": 32.5, "low": 31.47, "close": 31.71}, {"date": "2026-07-20", "open": 32.16, "high": 32.37, "low": 31.84, "close": 32.23}, {"date": "2026-07-21", "open": 32.02, "high": 32.2, "low": 31.45, "close": 32.0}, {"date": "2026-07-22", "open": 31.84, "high": 32.4, "low": 31.8, "close": 32.34}, {"date": "2026-07-23", "open": 32.57, "high": 32.91, "low": 32.19, "close": 32.35}, {"date": "2026-07-24", "open": 32.25, "high": 32.45, "low": 31.98, "close": 32.12}, {"date": "2026-07-27", "open": 32.5, "high": 32.815, "low": 32.24, "close": 32.78}, {"date": "2026-07-28", "open": 32.4, "high": 32.43, "low": 31.82, "close": 32.0}, {"date": "2026-07-29", "open": 32.52, "high": 32.63, "low": 32.1, "close": 32.1}, {"date": "2026-07-30", "open": 31.85, "high": 32.07, "low": 31.37, "close": 31.92}, {"date": "2026-07-31", "open": 32.39, "high": 32.72, "low": 32.15, "close": 32.72}, {"date": "2026-08-03", "open": 32.52, "high": 33.46, "low": 32.52, "close": 33.45}, {"date": "2026-08-04", "open": 33.51, "high": 34.3, "low": 33.51, "close": 33.79}, {"date": "2026-08-05", "open": 34.0, "high": 35.1, "low": 33.78, "close": 34.77}, {"date": "2026-08-06", "open": 34.78, "high": 35.2, "low": 34.675, "close": 35.11}, {"date": "2026-08-07", "open": 35.1, "high": 35.26, "low": 34.78, "close": 35.23}, {"date": "2026-08-10", "open": 34.82, "high": 34.97, "low": 34.53, "close": 34.79}, {"date": "2026-08-11", "open": 35.16, "high": 35.2, "low": 34.49, "close": 34.93}, {"date": "2026-08-12", "open": 34.61, "high": 34.9, "low": 33.81, "close": 34.53}, {"date": "2026-08-13", "open": 34.44, "high": 34.57, "low": 33.86, "close": 33.86}, {"date": "2026-08-14", "open": 33.4, "high": 33.76, "low": 33.3, "close": 33.69}, {"date": "2026-08-17", "open": 33.87, "high": 34.5, "low": 32.56, "close": 32.94}, {"date": "2026-08-18", "open": 32.61, "high": 33.86, "low": 31.5, "close": 31.5}, {"date": "2026-08-19", "open": 32.7, "high": 32.75, "low": 31.68, "close": 32.15}, {"date": "2026-08-20", "open": 30.0, "high": 30.36, "low": 27.52, "close": 30.05}, {"date": "2026-08-21", "open": 30.05, "high": 30.41, "low": 29.76, "close": 30.41}, {"date": "2026-08-24", "open": 31.24, "high": 31.75, "low": 30.6, "close": 31.11}, {"date": "2026-08-25", "open": 30.9, "high": 31.13, "low": 30.77, "close": 31.03}, {"date": "2026-08-26", "open": 31.05, "high": 31.23, "low": 30.63, "close": 30.76}, {"date": "2026-08-27", "open": 31.0, "high": 31.0, "low": 30.57, "close": 30.66}, {"date": "2026-08-28", "open": 30.58, "high": 30.86, "low": 30.54, "close": 30.86}, {"date": "2026-08-31", "open": 30.56, "high": 31.27, "low": 30.45, "close": 31.07}, {"date": "2026-09-01", "open": 30.72, "high": 31.35, "low": 30.6, "close": 31.35}, {"date": "2026-09-02", "open": 30.87, "high": 31.13, "low": 30.61, "close": 31.08}, {"date": "2026-09-03", "open": 31.61, "high": 32.155, "low": 31.61, "close": 32.0}, {"date": "2026-09-04", "open": 31.9, "high": 32.06, "low": 31.65, "close": 32.05}, {"date": "2026-09-07", "open": 32.65, "high": 32.9, "low": 32.29, "close": 32.56}, {"date": "2026-09-08", "open": 31.0, "high": 31.17, "low": 30.63, "close": 30.66}, {"date": "2026-09-09", "open": 30.66, "high": 31.3, "low": 30.47, "close": 31.12}, {"date": "2026-09-10", "open": 30.68, "high": 30.94, "low": 30.4, "close": 30.82}, {"date": "2026-09-11", "open": 30.39, "high": 30.48, "low": 29.95, "close": 30.21}, {"date": "2026-09-14", "open": 30.15, "high": 30.37, "low": 29.98, "close": 29.98}, {"date": "2026-09-15", "open": 29.87, "high": 29.98, "low": 29.21, "close": 29.63}, {"date": "2026-09-16", "open": 29.94, "high": 30.28, "low": 29.49, "close": 30.13}, {"date": "2026-09-17", "open": 31.34, "high": 31.34, "low": 30.38, "close": 31.03}, {"date": "2026-09-18", "open": 31.27, "high": 31.29, "low": 30.07, "close": 30.07}, {"date": "2026-09-21", "open": 29.56, "high": 30.32, "low": 29.56, "close": 29.95}];
+  var bars = [{"date": "2026-09-17", "open": 31.34, "high": 31.34, "low": 30.38, "close": 31.03}, {"date": "2026-09-18", "open": 31.27, "high": 31.29, "low": 30.07, "close": 30.07}, {"date": "2026-09-21", "open": 29.56, "high": 30.32, "low": 29.56, "close": 29.95}, {"date": "2026-09-22", "open": 29.86, "high": 30.32, "low": 29.7, "close": 29.92}, {"date": "2026-09-23", "open": 30.27, "high": 30.36, "low": 30.0, "close": 30.01}, {"date": "2026-09-24", "open": 29.59, "high": 30.81, "low": 29.585, "close": 30.7}, {"date": "2026-09-25", "open": 30.41, "high": 30.58, "low": 30.18, "close": 30.36}, {"date": "2026-09-28", "open": 30.2, "high": 30.36, "low": 30.01, "close": 30.36}, {"date": "2026-09-29", "open": 30.69, "high": 30.7, "low": 30.285, "close": 30.39}, {"date": "2026-09-30", "open": 30.27, "high": 30.46, "low": 29.9, "close": 30.43}, {"date": "2026-10-01", "open": 30.11, "high": 30.48, "low": 29.64, "close": 30.04}, {"date": "2026-10-02", "open": 30.14, "high": 30.69, "low": 29.81, "close": 30.61}, {"date": "2026-10-04", "open": 30.6, "high": 30.9, "low": 30.6, "close": 30.83}, {"date": "2026-10-05", "open": 31.33, "high": 32.38, "low": 30.91, "close": 31.18}, {"date": "2026-10-06", "open": 30.87, "high": 31.18, "low": 30.44, "close": 30.83}, {"date": "2026-10-07", "open": 30.55, "high": 30.69, "low": 30.26, "close": 30.34}, {"date": "2026-10-08", "open": 30.56, "high": 30.56, "low": 29.87, "close": 29.95}, {"date": "2026-10-11", "open": 30.31, "high": 31.14, "low": 30.14, "close": 31.0}, {"date": "2026-10-12", "open": 30.93, "high": 31.28, "low": 30.49, "close": 30.8}, {"date": "2026-10-13", "open": 30.7, "high": 30.955, "low": 30.52, "close": 30.85}, {"date": "2026-10-14", "open": 30.82, "high": 31.05, "low": 30.5, "close": 30.84}, {"date": "2026-10-15", "open": 32.15, "high": 32.65, "low": 31.665, "close": 32.19}, {"date": "2026-10-18", "open": 32.19, "high": 32.5, "low": 31.94, "close": 32.5}, {"date": "2026-10-19", "open": 32.5, "high": 33.0, "low": 32.21, "close": 32.83}, {"date": "2026-10-20", "open": 32.85, "high": 32.87, "low": 32.19, "close": 32.74}, {"date": "2026-10-21", "open": 32.87, "high": 32.88, "low": 32.16, "close": 32.27}, {"date": "2026-10-22", "open": 32.18, "high": 32.36, "low": 31.635, "close": 32.36}, {"date": "2026-10-25", "open": 33.2, "high": 34.3, "low": 31.54, "close": 33.31}, {"date": "2026-10-26", "open": 33.92, "high": 34.0, "low": 32.95, "close": 33.25}, {"date": "2026-10-27", "open": 34.11, "high": 34.19, "low": 33.41, "close": 33.49}, {"date": "2026-10-28", "open": 33.52, "high": 33.61, "low": 32.96, "close": 33.19}, {"date": "2026-10-29", "open": 33.5, "high": 33.6, "low": 33.145, "close": 33.29}, {"date": "2026-11-01", "open": 33.21, "high": 33.49, "low": 33.09, "close": 33.48}, {"date": "2026-11-02", "open": 33.7, "high": 33.76, "low": 33.27, "close": 33.3}, {"date": "2026-11-03", "open": 33.11, "high": 33.39, "low": 32.47, "close": 32.47}, {"date": "2026-11-04", "open": 32.88, "high": 32.89, "low": 31.71, "close": 31.9}, {"date": "2026-11-05", "open": 31.59, "high": 31.77, "low": 30.5, "close": 31.41}, {"date": "2026-11-08", "open": 31.25, "high": 31.93, "low": 30.96, "close": 31.93}, {"date": "2026-11-09", "open": 32.13, "high": 32.595, "low": 32.13, "close": 32.41}, {"date": "2026-11-10", "open": 32.66, "high": 32.66, "low": 32.27, "close": 32.64}, {"date": "2026-11-11", "open": 32.96, "high": 32.96, "low": 32.675, "close": 32.95}, {"date": "2026-11-12", "open": 32.65, "high": 32.81, "low": 32.41, "close": 32.66}, {"date": "2026-11-15", "open": 32.65, "high": 32.71, "low": 32.11, "close": 32.71}, {"date": "2026-11-16", "open": 33.6, "high": 33.6, "low": 31.85, "close": 32.0}, {"date": "2026-11-17", "open": 32.19, "high": 32.345, "low": 31.61, "close": 31.79}, {"date": "2026-11-18", "open": 31.6, "high": 31.7, "low": 31.02, "close": 31.2}, {"date": "2026-11-19", "open": 31.5, "high": 31.5, "low": 30.42, "close": 30.76}, {"date": "2026-11-22", "open": 30.5, "high": 31.445, "low": 30.43, "close": 31.1}, {"date": "2026-11-23", "open": 31.62, "high": 32.2, "low": 31.43, "close": 31.9}, {"date": "2026-11-24", "open": 32.25, "high": 32.25, "low": 31.59, "close": 31.64}, {"date": "2026-11-25", "open": 31.76, "high": 32.21, "low": 31.61, "close": 32.07}, {"date": "2026-11-26", "open": 32.3, "high": 32.3, "low": 31.97, "close": 32.07}, {"date": "2026-11-29", "open": 32.49, "high": 32.92, "low": 32.1, "close": 32.73}, {"date": "2026-11-30", "open": 32.92, "high": 33.54, "low": 32.73, "close": 33.43}, {"date": "2026-12-01", "open": 33.86, "high": 34.77, "low": 33.75, "close": 34.42}, {"date": "2026-12-02", "open": 34.88, "high": 34.88, "low": 33.53, "close": 33.76}, {"date": "2026-12-03", "open": 34.08, "high": 34.225, "low": 33.76, "close": 33.76}, {"date": "2026-12-06", "open": 34.29, "high": 34.53, "low": 33.95, "close": 34.41}, {"date": "2026-12-07", "open": 34.65, "high": 34.74, "low": 34.04, "close": 34.11}, {"date": "2026-12-08", "open": 34.31, "high": 34.38, "low": 33.81, "close": 33.81}, {"date": "2026-12-09", "open": 34.06, "high": 34.06, "low": 33.62, "close": 33.62}, {"date": "2026-12-10", "open": 33.16, "high": 33.42, "low": 32.78, "close": 32.88}, {"date": "2026-12-13", "open": 32.81, "high": 32.91, "low": 32.14, "close": 32.36}, {"date": "2026-12-14", "open": 32.14, "high": 33.18, "low": 32.04, "close": 33.13}, {"date": "2026-12-15", "open": 32.89, "high": 33.3, "low": 32.77, "close": 33.3}, {"date": "2026-12-17", "open": 33.64, "high": 34.38, "low": 33.41, "close": 34.11}];
   var canvas = document.getElementById('tickerCandleChart');
   var tooltip = document.getElementById('tickerCandleTooltip');
   if (!canvas) return;
