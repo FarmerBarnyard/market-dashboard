@@ -2750,7 +2750,7 @@
       },
       {
         "date": "2026-12-19",
-        "price": 43.47,
+        "price": 44.44,
         "currency": "AUD",
         "move_pct": 4.62,
         "move_points": 1.92,
@@ -2761,7 +2761,7 @@
         "source_url": "Yahoo Finance (free)",
         "week52_low": 37.29,
         "week52_high": 74.94,
-        "dividend_yield": "1.91%"
+        "dividend_yield": "1.87%"
       }
     ]
   },
@@ -3851,7 +3851,7 @@
         ],
         "note": "4 payments in trailing 12mo (Yahoo data)",
         "source_url": "Yahoo Finance (free)",
-        "week52_low": 251.75,
+        "week52_low": 268.29,
         "week52_high": 1255.0,
         "dividend_yield": "0.07%"
       }
@@ -11973,7 +11973,7 @@
         ],
         "note": "No dividend paid",
         "source_url": "Yahoo Finance (free)",
-        "week52_low": 27.625,
+        "week52_low": 28.325,
         "week52_high": 294.299,
         "dividend_yield": "0.0%"
       }
@@ -17298,7 +17298,7 @@
         ],
         "note": "4 payments in trailing 12mo (Yahoo data)",
         "source_url": "Yahoo Finance (free)",
-        "week52_low": 166.08,
+        "week52_low": 170.76,
         "week52_high": 438.5,
         "dividend_yield": "0.6%"
       }
@@ -19634,7 +19634,7 @@
       },
       {
         "date": "2026-12-19",
-        "price": 0.795,
+        "price": 0.775,
         "currency": "AUD",
         "move_pct": 8.16,
         "move_points": 0.06,
@@ -20526,7 +20526,7 @@
       },
       {
         "date": "2026-12-19",
-        "price": 10.32,
+        "price": 11.08,
         "currency": "AUD",
         "move_pct": 4.35,
         "move_points": 0.43,
@@ -21930,7 +21930,7 @@
       },
       {
         "date": "2026-12-19",
-        "price": 4.03,
+        "price": 4.08,
         "currency": "AUD",
         "move_pct": -3.36,
         "move_points": -0.14,
@@ -21943,7 +21943,7 @@
         "source_url": "Yahoo Finance (free)",
         "week52_low": 2.63,
         "week52_high": 4.215,
-        "dividend_yield": "4.96%"
+        "dividend_yield": "4.9%"
       }
     ]
   },
@@ -23326,7 +23326,7 @@
       },
       {
         "date": "2026-12-19",
-        "price": 13.16,
+        "price": 13.37,
         "currency": "AUD",
         "move_pct": 4.44,
         "move_points": 0.56,
@@ -24947,7 +24947,7 @@
       },
       {
         "date": "2026-12-19",
-        "price": 1.695,
+        "price": 1.75,
         "currency": "AUD",
         "move_pct": -2.02,
         "move_points": -0.03,
@@ -24958,7 +24958,7 @@
         "source_url": "Yahoo Finance (free)",
         "week52_low": 1.612,
         "week52_high": 6.685,
-        "dividend_yield": "1.2%"
+        "dividend_yield": "1.17%"
       }
     ]
   },
@@ -25658,7 +25658,7 @@
       },
       {
         "date": "2026-12-19",
-        "price": 1.405,
+        "price": 1.545,
         "currency": "AUD",
         "move_pct": 6.44,
         "move_points": 0.08,
@@ -28238,7 +28238,7 @@
       },
       {
         "date": "2026-12-19",
-        "price": 19.43,
+        "price": 20.41,
         "currency": "AUD",
         "move_pct": 5.77,
         "move_points": 1.06,
@@ -35654,7 +35654,7 @@
       },
       {
         "date": "2026-12-19",
-        "price": 4.6,
+        "price": 4.67,
         "currency": "AUD",
         "move_pct": 4.78,
         "move_points": 0.21,
@@ -36042,7 +36042,7 @@
       },
       {
         "date": "2026-12-19",
-        "price": 249.26,
+        "price": 281.67,
         "currency": "AUD",
         "move_pct": 11.33,
         "move_points": 25.36,
@@ -36052,8 +36052,8 @@
         "note": "Only 2 payment(s) in trailing 12mo -- irregular",
         "source_url": "Yahoo Finance (free)",
         "week52_low": 107.75,
-        "week52_high": 249.26,
-        "dividend_yield": "0.28%"
+        "week52_high": 281.69,
+        "dividend_yield": "0.24%"
       }
     ]
   },
@@ -37028,7 +37028,7 @@
       },
       {
         "date": "2026-12-19",
-        "price": 4.54,
+        "price": 4.79,
         "currency": "AUD",
         "move_pct": -4.62,
         "move_points": -0.22,
@@ -37041,7 +37041,7 @@
         "source_url": "Yahoo Finance (free)",
         "week52_low": 4.2,
         "week52_high": 4.98,
-        "dividend_yield": "3.95%"
+        "dividend_yield": "3.75%"
       }
     ]
   },
@@ -41227,7 +41227,7 @@
       },
       {
         "date": "2026-12-19",
-        "price": 7.42,
+        "price": 7.65,
         "currency": "AUD",
         "move_pct": -6.9,
         "move_points": -0.55,
@@ -41238,7 +41238,7 @@
         "source_url": "Yahoo Finance (free)",
         "week52_low": 4.51,
         "week52_high": 8.84,
-        "dividend_yield": "0.67%"
+        "dividend_yield": "0.65%"
       }
     ]
   },
@@ -41713,7 +41713,7 @@
       },
       {
         "date": "2026-12-19",
-        "price": 23.13,
+        "price": 22.36,
         "currency": "AUD",
         "move_pct": -4.02,
         "move_points": -0.97,
@@ -41726,7 +41726,7 @@
         "source_url": "Yahoo Finance (free)",
         "week52_low": 17.07,
         "week52_high": 31.96,
-        "dividend_yield": "2.38%"
+        "dividend_yield": "2.46%"
       }
     ]
   },
@@ -51246,7 +51246,7 @@
       },
       {
         "date": "2026-12-19",
-        "price": 1.22,
+        "price": 1.215,
         "currency": "AUD",
         "move_pct": -2.01,
         "move_points": -0.03,
@@ -56719,7 +56719,7 @@
       },
       {
         "date": "2026-12-19",
-        "price": 31.71,
+        "price": 32.17,
         "currency": "AUD",
         "move_pct": 3.73,
         "move_points": 1.14,
@@ -56730,7 +56730,7 @@
         "source_url": "Yahoo Finance (free)",
         "week52_low": 20.14,
         "week52_high": 35.15,
-        "dividend_yield": "1.28%"
+        "dividend_yield": "1.26%"
       }
     ]
   },
@@ -59485,7 +59485,7 @@
       },
       {
         "date": "2026-12-19",
-        "price": 6.18,
+        "price": 6.27,
         "currency": "AUD",
         "move_pct": -2.98,
         "move_points": -0.19,
@@ -59498,7 +59498,7 @@
         "source_url": "Yahoo Finance (free)",
         "week52_low": 4.43,
         "week52_high": 7.14,
-        "dividend_yield": "3.49%"
+        "dividend_yield": "3.44%"
       }
     ]
   },
@@ -62712,7 +62712,7 @@
       },
       {
         "date": "2026-12-19",
-        "price": 2.84,
+        "price": 2.82,
         "currency": "AUD",
         "move_pct": -2.41,
         "move_points": -0.07,
@@ -62725,7 +62725,7 @@
         "source_url": "Yahoo Finance (free)",
         "week52_low": 2.63,
         "week52_high": 3.48,
-        "dividend_yield": "6.16%"
+        "dividend_yield": "6.21%"
       }
     ]
   },
