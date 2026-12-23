@@ -1381,6 +1381,23 @@
         "week52_low": 190.91,
         "week52_high": 487.91,
         "dividend_yield": "0.21%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 223.92,
+        "currency": "USD",
+        "move_pct": -8.35,
+        "move_points": -20.39,
+        "move_label": "day",
+        "rating": "4-star analyst consensus, fair value not available",
+        "lists": [
+          "Mid-Term"
+        ],
+        "note": "4 payments in trailing 12mo (Yahoo data)",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 190.91,
+        "week52_high": 487.91,
+        "dividend_yield": "0.23%"
       }
     ]
   },
@@ -2277,6 +2294,21 @@
         "currency": "AUD",
         "move_pct": -2.65,
         "move_points": -0.01,
+        "move_label": "day",
+        "rating": "No analyst-consensus coverage found",
+        "lists": [],
+        "note": "No dividend paid",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 0.505,
+        "week52_high": 2.65,
+        "dividend_yield": "0.0%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 0.605,
+        "currency": "AUD",
+        "move_pct": 2.86,
+        "move_points": 0.02,
         "move_label": "day",
         "rating": "No analyst-consensus coverage found",
         "lists": [],
@@ -3263,6 +3295,21 @@
         "week52_low": 2.37,
         "week52_high": 6.81,
         "dividend_yield": "1.88%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 2.82,
+        "currency": "AUD",
+        "move_pct": 3.85,
+        "move_points": 0.1,
+        "move_label": "day",
+        "rating": "No analyst-consensus coverage found",
+        "lists": [],
+        "note": "Only 1 payment(s) in trailing 12mo -- irregular",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 2.37,
+        "week52_high": 6.81,
+        "dividend_yield": "1.77%"
       }
     ]
   },
@@ -4805,6 +4852,23 @@
         "week52_low": 906.33,
         "week52_high": 1714.09,
         "dividend_yield": "0.49%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 1418.26,
+        "currency": "USD",
+        "move_pct": -7.46,
+        "move_points": -114.28,
+        "move_label": "day",
+        "rating": "4-star analyst consensus, fair value not available",
+        "lists": [
+          "Mid-Term"
+        ],
+        "note": "4 payments in trailing 12mo (Yahoo data)",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 906.33,
+        "week52_high": 1714.09,
+        "dividend_yield": "0.53%"
       }
     ]
   },
@@ -5772,6 +5836,23 @@
         "week52_low": 362.55,
         "week52_high": 539.48,
         "dividend_yield": "0.0%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 422.1,
+        "currency": "USD",
+        "move_pct": -10.68,
+        "move_points": -50.47,
+        "move_label": "day",
+        "rating": "4-star analyst consensus, fair value not available",
+        "lists": [
+          "Mid-Term"
+        ],
+        "note": "No dividend paid",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 362.55,
+        "week52_high": 539.48,
+        "dividend_yield": "0.0%"
       }
     ]
   },
@@ -6603,6 +6684,23 @@
         "price": 224.49,
         "currency": "USD",
         "move_pct": -6.7,
+        "move_points": -16.13,
+        "move_label": "day",
+        "rating": "4-star analyst consensus, fair value not available",
+        "lists": [
+          "Mid-Term"
+        ],
+        "note": "No dividend paid",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 97.89,
+        "week52_high": 499.476,
+        "dividend_yield": "0.0%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 208.36,
+        "currency": "USD",
+        "move_pct": -7.19,
         "move_points": -16.13,
         "move_label": "day",
         "rating": "4-star analyst consensus, fair value not available",
@@ -8737,6 +8835,23 @@
         "week52_low": 317.44,
         "week52_high": 1143.0,
         "dividend_yield": "0.0%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 632.87,
+        "currency": "USD",
+        "move_pct": -8.12,
+        "move_points": -55.91,
+        "move_label": "day",
+        "rating": "4-star analyst consensus, fair value not available",
+        "lists": [
+          "Mid-Term"
+        ],
+        "note": "No dividend paid",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 317.44,
+        "week52_high": 1143.0,
+        "dividend_yield": "0.0%"
       }
     ]
   },
@@ -9701,6 +9816,23 @@
         "week52_low": 70.69,
         "week52_high": 329.88,
         "dividend_yield": "0.14%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 161.53,
+        "currency": "USD",
+        "move_pct": -7.64,
+        "move_points": -13.37,
+        "move_label": "day",
+        "rating": "4-star analyst consensus, fair value not available",
+        "lists": [
+          "Mid-Term"
+        ],
+        "note": "4 payments in trailing 12mo (Yahoo data)",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 70.69,
+        "week52_high": 329.88,
+        "dividend_yield": "0.15%"
       }
     ]
   },
@@ -9896,6 +10028,23 @@
         "currency": "USD",
         "move_pct": -1.0,
         "move_points": -0.87,
+        "move_label": "day",
+        "rating": "4-star analyst consensus, fair value not available",
+        "lists": [
+          "Mid-Term"
+        ],
+        "note": "No dividend paid",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 82.59,
+        "week52_high": 102.11,
+        "dividend_yield": "0.0%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 88.13,
+        "currency": "USD",
+        "move_pct": 1.72,
+        "move_points": 1.49,
         "move_label": "day",
         "rating": "4-star analyst consensus, fair value not available",
         "lists": [
@@ -10943,6 +11092,23 @@
         "currency": "USD",
         "move_pct": 5.81,
         "move_points": 16.86,
+        "move_label": "day",
+        "rating": "4-star analyst consensus, fair value not available",
+        "lists": [
+          "Mid-Term"
+        ],
+        "note": "No dividend paid",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 262.75,
+        "week52_high": 416.69,
+        "dividend_yield": "0.0%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 277.71,
+        "currency": "USD",
+        "move_pct": -13.86,
+        "move_points": -44.7,
         "move_label": "day",
         "rating": "4-star analyst consensus, fair value not available",
         "lists": [
@@ -12042,6 +12208,23 @@
         "week52_low": 28.325,
         "week52_high": 294.299,
         "dividend_yield": "0.0%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 86.34,
+        "currency": "USD",
+        "move_pct": -6.0,
+        "move_points": -5.51,
+        "move_label": "day",
+        "rating": "4-star analyst consensus, fair value not available",
+        "lists": [
+          "Mid-Term"
+        ],
+        "note": "No dividend paid",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 29.25,
+        "week52_high": 294.299,
+        "dividend_yield": "0.0%"
       }
     ]
   },
@@ -12878,6 +13061,23 @@
         "currency": "USD",
         "move_pct": -1.98,
         "move_points": -1.17,
+        "move_label": "day",
+        "rating": "4-star analyst consensus, fair value not available",
+        "lists": [
+          "Mid-Term"
+        ],
+        "note": "No dividend paid",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 51.65,
+        "week52_high": 197.0,
+        "dividend_yield": "0.0%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 61.51,
+        "currency": "USD",
+        "move_pct": 6.09,
+        "move_points": 3.53,
         "move_label": "day",
         "rating": "4-star analyst consensus, fair value not available",
         "lists": [
@@ -21965,6 +22165,21 @@
         "week52_low": 9.88,
         "week52_high": 20.47,
         "dividend_yield": "0.0%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 11.26,
+        "currency": "AUD",
+        "move_pct": -1.49,
+        "move_points": -0.17,
+        "move_label": "day",
+        "rating": "No analyst-consensus coverage found",
+        "lists": [],
+        "note": "No dividend paid",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 9.88,
+        "week52_high": 20.47,
+        "dividend_yield": "0.0%"
       }
     ]
   },
@@ -22343,6 +22558,21 @@
         "week52_low": 4.92,
         "week52_high": 8.69,
         "dividend_yield": "1.05%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 6.53,
+        "currency": "AUD",
+        "move_pct": 5.97,
+        "move_points": 0.37,
+        "move_label": "day",
+        "rating": "No analyst-consensus coverage found",
+        "lists": [],
+        "note": "Only 2 payment(s) in trailing 12mo -- irregular",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 4.92,
+        "week52_high": 8.69,
+        "dividend_yield": "0.92%"
       }
     ]
   },
@@ -23859,6 +24089,21 @@
         "week52_low": 27.86,
         "week52_high": 70.6,
         "dividend_yield": "0.69%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 71.76,
+        "currency": "AUD",
+        "move_pct": 3.64,
+        "move_points": 2.55,
+        "move_label": "day",
+        "rating": "No analyst-consensus coverage found",
+        "lists": [],
+        "note": "Only 2 payment(s) in trailing 12mo -- irregular",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 27.86,
+        "week52_high": 72.57,
+        "dividend_yield": "0.68%"
       }
     ]
   },
@@ -24245,6 +24490,21 @@
         "currency": "AUD",
         "move_pct": -4.51,
         "move_points": -0.63,
+        "move_label": "day",
+        "rating": "No analyst-consensus coverage found",
+        "lists": [],
+        "note": "No dividend paid",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 12.36,
+        "week52_high": 25.6,
+        "dividend_yield": "0.0%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 12.8,
+        "currency": "AUD",
+        "move_pct": -1.54,
+        "move_points": -0.2,
         "move_label": "day",
         "rating": "No analyst-consensus coverage found",
         "lists": [],
@@ -24967,6 +25227,23 @@
         "week52_low": 1.75,
         "week52_high": 2.32,
         "dividend_yield": "5.72%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 2.06,
+        "currency": "AUD",
+        "move_pct": -3.26,
+        "move_points": -0.07,
+        "move_label": "day",
+        "rating": "No analyst-consensus coverage found",
+        "lists": [
+          "Dividends"
+        ],
+        "note": "Only 2 payment(s) in trailing 12mo -- irregular",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 1.75,
+        "week52_high": 2.32,
+        "dividend_yield": "5.97%"
       }
     ]
   },
@@ -26733,6 +27010,21 @@
         "week52_low": 6.64,
         "week52_high": 9.9,
         "dividend_yield": "1.42%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 8.53,
+        "currency": "AUD",
+        "move_pct": 2.84,
+        "move_points": 0.24,
+        "move_label": "day",
+        "rating": "No analyst-consensus coverage found",
+        "lists": [],
+        "note": "Only 2 payment(s) in trailing 12mo -- irregular",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 6.64,
+        "week52_high": 9.9,
+        "dividend_yield": "1.17%"
       }
     ]
   },
@@ -30504,6 +30796,24 @@
         "week52_low": 53.42,
         "week52_high": 105.91,
         "dividend_yield": "3.11%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 66.14,
+        "currency": "USD",
+        "move_pct": 1.86,
+        "move_points": 1.21,
+        "move_label": "day",
+        "rating": "4-star analyst consensus, fair value not available",
+        "lists": [
+          "Mid-Term",
+          "Dividends"
+        ],
+        "note": "4 payments in trailing 12mo (Yahoo data)",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 53.42,
+        "week52_high": 105.91,
+        "dividend_yield": "2.75%"
       }
     ]
   },
@@ -31802,6 +32112,23 @@
         "currency": "USD",
         "move_pct": -6.4,
         "move_points": -6.8,
+        "move_label": "day",
+        "rating": "4-star analyst consensus, fair value not available",
+        "lists": [
+          "Mid-Term"
+        ],
+        "note": "No dividend paid",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 73.52,
+        "week52_high": 299.86,
+        "dividend_yield": "0.0%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 93.03,
+        "currency": "USD",
+        "move_pct": -6.38,
+        "move_points": -6.34,
         "move_label": "day",
         "rating": "4-star analyst consensus, fair value not available",
         "lists": [
@@ -34347,6 +34674,23 @@
         "week52_low": 123.47,
         "week52_high": 171.48,
         "dividend_yield": "4.14%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 139.21,
+        "currency": "USD",
+        "move_pct": 1.74,
+        "move_points": 2.38,
+        "move_label": "day",
+        "rating": "3-star analyst consensus, fair value not available",
+        "lists": [
+          "Dividends"
+        ],
+        "note": "4 payments in trailing 12mo (Yahoo data)",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 123.47,
+        "week52_high": 171.48,
+        "dividend_yield": "4.21%"
       }
     ]
   },
@@ -34782,6 +35126,21 @@
         "week52_low": 96.79,
         "week52_high": 193.0,
         "dividend_yield": "0.0%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 121.84,
+        "currency": "AUD",
+        "move_pct": 4.2,
+        "move_points": 4.89,
+        "move_label": "day",
+        "rating": "No analyst-consensus coverage found",
+        "lists": [],
+        "note": "No dividend paid",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 96.79,
+        "week52_high": 193.0,
+        "dividend_yield": "0.0%"
       }
     ]
   },
@@ -35058,6 +35417,21 @@
         "currency": "AUD",
         "move_pct": 7.05,
         "move_points": 0.96,
+        "move_label": "day",
+        "rating": "No analyst-consensus coverage found",
+        "lists": [],
+        "note": "No dividend paid",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 10.69,
+        "week52_high": 22.37,
+        "dividend_yield": "0.0%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 16.32,
+        "currency": "AUD",
+        "move_pct": 6.77,
+        "move_points": 1.04,
         "move_label": "day",
         "rating": "No analyst-consensus coverage found",
         "lists": [],
@@ -36089,6 +36463,21 @@
         "week52_low": 3.33,
         "week52_high": 8.82,
         "dividend_yield": "0.0%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 4.62,
+        "currency": "AUD",
+        "move_pct": -1.18,
+        "move_points": -0.06,
+        "move_label": "day",
+        "rating": "No analyst-consensus coverage found",
+        "lists": [],
+        "note": "No dividend paid",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 3.33,
+        "week52_high": 8.82,
+        "dividend_yield": "0.0%"
       }
     ]
   },
@@ -36492,6 +36881,21 @@
         "week52_low": 107.75,
         "week52_high": 284.16,
         "dividend_yield": "0.25%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 266.49,
+        "currency": "AUD",
+        "move_pct": -3.19,
+        "move_points": -8.83,
+        "move_label": "day",
+        "rating": "No analyst-consensus coverage found",
+        "lists": [],
+        "note": "Only 2 payment(s) in trailing 12mo -- irregular",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 107.75,
+        "week52_high": 284.16,
+        "dividend_yield": "0.26%"
       }
     ]
   },
@@ -36656,6 +37060,23 @@
         "week52_low": 0.925,
         "week52_high": 1.37,
         "dividend_yield": "2.82%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 1.14,
+        "currency": "AUD",
+        "move_pct": -2.15,
+        "move_points": -0.03,
+        "move_label": "day",
+        "rating": "No analyst-consensus coverage found",
+        "lists": [
+          "Dividends"
+        ],
+        "note": "Only 2 payment(s) in trailing 12mo -- irregular",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 0.925,
+        "week52_high": 1.37,
+        "dividend_yield": "2.63%"
       }
     ]
   },
@@ -38016,6 +38437,23 @@
         "week52_low": 5.9,
         "week52_high": 10.45,
         "dividend_yield": "3.34%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 9.61,
+        "currency": "AUD",
+        "move_pct": 2.87,
+        "move_points": 0.27,
+        "move_label": "day",
+        "rating": "No analyst-consensus coverage found",
+        "lists": [
+          "Dividends"
+        ],
+        "note": "Only 2 payment(s) in trailing 12mo -- irregular",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 5.9,
+        "week52_high": 10.45,
+        "dividend_yield": "3.2%"
       }
     ]
   },
@@ -40745,6 +41183,23 @@
         "source_url": "Yahoo Finance (free)",
         "week52_low": 185.5,
         "week52_high": 303.79,
+        "dividend_yield": "0.0%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 220.12,
+        "currency": "USD",
+        "move_pct": 1.92,
+        "move_points": 4.15,
+        "move_label": "day",
+        "rating": "4-star analyst consensus, fair value not available",
+        "lists": [
+          "Mid-Term"
+        ],
+        "note": "No dividend paid",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 185.5,
+        "week52_high": 303.1,
         "dividend_yield": "0.0%"
       }
     ]
@@ -44152,6 +44607,23 @@
         "week52_low": 4.55,
         "week52_high": 6.81,
         "dividend_yield": "5.34%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 5.37,
+        "currency": "AUD",
+        "move_pct": 3.46,
+        "move_points": 0.18,
+        "move_label": "day",
+        "rating": "No analyst-consensus coverage found",
+        "lists": [
+          "Dividends"
+        ],
+        "note": "Only 2 payment(s) in trailing 12mo -- irregular",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 4.47,
+        "week52_high": 6.81,
+        "dividend_yield": "4.53%"
       }
     ]
   },
@@ -45951,6 +46423,23 @@
         "week52_low": 20.48,
         "week52_high": 32.86,
         "dividend_yield": "5.17%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 26.93,
+        "currency": "USD",
+        "move_pct": 2.67,
+        "move_points": 0.7,
+        "move_label": "day",
+        "rating": "3-star analyst consensus, fair value not available",
+        "lists": [
+          "Dividends"
+        ],
+        "note": "4 payments in trailing 12mo (Yahoo data)",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 20.48,
+        "week52_high": 32.86,
+        "dividend_yield": "4.9%"
       }
     ]
   },
@@ -46258,6 +46747,23 @@
         "week52_low": 85.45,
         "week52_high": 127.98,
         "dividend_yield": "4.33%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 109.5,
+        "currency": "USD",
+        "move_pct": 1.9,
+        "move_points": 2.04,
+        "move_label": "day",
+        "rating": "3-star analyst consensus, fair value not available",
+        "lists": [
+          "Dividends"
+        ],
+        "note": "4 payments in trailing 12mo (Yahoo data)",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 85.45,
+        "week52_high": 127.98,
+        "dividend_yield": "4.25%"
       }
     ]
   },
@@ -48047,6 +48553,21 @@
         "week52_low": 8.26,
         "week52_high": 18.22,
         "dividend_yield": "0.0%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 13.36,
+        "currency": "AUD",
+        "move_pct": -2.2,
+        "move_points": -0.3,
+        "move_label": "day",
+        "rating": "No analyst-consensus coverage found",
+        "lists": [],
+        "note": "No dividend paid",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 8.26,
+        "week52_high": 18.22,
+        "dividend_yield": "0.0%"
       }
     ]
   },
@@ -48554,6 +49075,21 @@
         "source_url": "Yahoo Finance (free)",
         "week52_low": 25.5,
         "week52_high": 39.94,
+        "dividend_yield": "1.05%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 37.04,
+        "currency": "AUD",
+        "move_pct": -0.98,
+        "move_points": -0.36,
+        "move_label": "day",
+        "rating": "No analyst-consensus coverage found",
+        "lists": [],
+        "note": "4 payments in trailing 12mo (Yahoo data)",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 25.5,
+        "week52_high": 39.1,
         "dividend_yield": "1.05%"
       }
     ]
@@ -50374,6 +50910,23 @@
         "week52_low": 42.12,
         "week52_high": 151.0,
         "dividend_yield": "0.0%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 56.24,
+        "currency": "USD",
+        "move_pct": -7.98,
+        "move_points": -4.88,
+        "move_label": "day",
+        "rating": "4-star analyst consensus, fair value not available",
+        "lists": [
+          "Mid-Term"
+        ],
+        "note": "No dividend paid",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 42.12,
+        "week52_high": 151.0,
+        "dividend_yield": "0.0%"
       }
     ]
   },
@@ -51084,6 +51637,23 @@
         "currency": "USD",
         "move_pct": -0.3,
         "move_points": -0.13,
+        "move_label": "day",
+        "rating": "4-star analyst consensus, fair value not available",
+        "lists": [
+          "Mid-Term"
+        ],
+        "note": "No dividend paid",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 35.43,
+        "week52_high": 50.17,
+        "dividend_yield": "0.0%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 44.52,
+        "currency": "USD",
+        "move_pct": 2.18,
+        "move_points": 0.95,
         "move_label": "day",
         "rating": "4-star analyst consensus, fair value not available",
         "lists": [
@@ -52547,6 +53117,23 @@
       },
       {
         "date": "2026-11-24",
+        "price": 7.79,
+        "currency": "AUD",
+        "move_pct": -0.89,
+        "move_points": -0.07,
+        "move_label": "day",
+        "rating": "No analyst-consensus coverage found",
+        "lists": [
+          "Dividends"
+        ],
+        "note": "Only 1 payment(s) in trailing 12mo -- irregular",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 7.26,
+        "week52_high": 11.55,
+        "dividend_yield": "3.27%"
+      },
+      {
+        "date": "2026-12-23",
         "price": 7.79,
         "currency": "AUD",
         "move_pct": -0.89,
@@ -54754,6 +55341,23 @@
         "currency": "USD",
         "move_pct": -0.28,
         "move_points": -0.24,
+        "move_label": "day",
+        "rating": "4-star analyst consensus, fair value not available",
+        "lists": [
+          "Mid-Term"
+        ],
+        "note": "No dividend paid",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 71.94,
+        "week52_high": 125.36,
+        "dividend_yield": "0.0%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 89.33,
+        "currency": "USD",
+        "move_pct": 1.81,
+        "move_points": 1.59,
         "move_label": "day",
         "rating": "4-star analyst consensus, fair value not available",
         "lists": [
@@ -58617,6 +59221,24 @@
         "week52_low": 116.88,
         "week52_high": 179.68,
         "dividend_yield": "2.12%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 161.51,
+        "currency": "USD",
+        "move_pct": 3.76,
+        "move_points": 5.85,
+        "move_label": "day",
+        "rating": "4-star analyst consensus, fair value not available",
+        "lists": [
+          "Mid-Term",
+          "Dividends"
+        ],
+        "note": "4 payments in trailing 12mo (Yahoo data)",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 116.88,
+        "week52_high": 179.68,
+        "dividend_yield": "2.03%"
       }
     ]
   },
@@ -59131,6 +59753,23 @@
         "currency": "AUD",
         "move_pct": -2.41,
         "move_points": -0.04,
+        "move_label": "day",
+        "rating": "No analyst-consensus coverage found",
+        "lists": [
+          "Dividends"
+        ],
+        "note": "Only 2 payment(s) in trailing 12mo -- irregular",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 1.445,
+        "week52_high": 5.36,
+        "dividend_yield": "8.95%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 1.76,
+        "currency": "AUD",
+        "move_pct": -1.02,
+        "move_points": -0.02,
         "move_label": "day",
         "rating": "No analyst-consensus coverage found",
         "lists": [
@@ -62350,6 +62989,21 @@
         "currency": "AUD",
         "move_pct": 3.06,
         "move_points": 0.13,
+        "move_label": "day",
+        "rating": "No analyst-consensus coverage found",
+        "lists": [],
+        "note": "No dividend paid",
+        "source_url": "Yahoo Finance (free)",
+        "week52_low": 1.97,
+        "week52_high": 16.07,
+        "dividend_yield": "0.0%"
+      },
+      {
+        "date": "2026-12-23",
+        "price": 4.43,
+        "currency": "AUD",
+        "move_pct": 3.22,
+        "move_points": 0.14,
         "move_label": "day",
         "rating": "No analyst-consensus coverage found",
         "lists": [],
